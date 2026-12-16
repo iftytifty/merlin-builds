@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "4",
+          "date": "2026-12-15",
+          "localizedDescription": "Fix Infinite Whiteboard zoom/pan ink unrendering & fading with 120Hz vector world renderer and taper fix",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.3-b4/Merlin.ipa",
+          "size": 1781820,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "3",
           "date": "2026-12-15",
