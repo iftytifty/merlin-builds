@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.9",
+          "buildVersion": "10",
+          "date": "2026-12-16",
+          "localizedDescription": "Native .pkd persistence, incremental PC merge, 10ms live erase & thickness tuning",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.9-b10/Merlin.ipa",
+          "size": 1912887,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "9",
           "date": "2026-12-16",
