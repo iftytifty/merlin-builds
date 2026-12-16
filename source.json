@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "8",
+          "date": "2026-12-16",
+          "localizedDescription": "Restore native Apple Notes PKCanvasView inking with 8192pt-bucketed non-flicker frame and 120ms live erase",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.7-b8/Merlin.ipa",
+          "size": 1844320,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "7",
           "date": "2026-12-16",
