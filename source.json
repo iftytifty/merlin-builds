@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.6",
+          "buildVersion": "7",
+          "date": "2026-12-16",
+          "localizedDescription": "Fix Scrolling Notes 120ms live erase and eliminate sheet-expansion ink flicker",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.6-b7/Merlin.ipa",
+          "size": 1852663,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.5",
           "buildVersion": "6",
           "date": "2026-12-16",
