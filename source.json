@@ -1,0 +1,34 @@
+{
+  "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
+  "name": "Merlin Releases",
+  "identifier": "com.merlin.notes.source",
+  "sourceURL": "https://raw.githubusercontent.com/iftytifty/merlin-builds/main/source.json",
+  "subtitle": "Merlin Apple Notes + Windows Ink Sync for iPadOS",
+  "description": "Official SideStore release feed for Merlin (builds compiled cleanly without exposing private source code).",
+  "iconURL": "https://raw.githubusercontent.com/iftytifty/merlin-builds/main/icon.png",
+  "tintColor": "#E0A800",
+  "apps": [
+    {
+      "name": "Merlin",
+      "bundleIdentifier": "com.merlin.notes",
+      "developerName": "iftytifty",
+      "subtitle": "Apple Notes fidelity + live Windows ink sync",
+      "localizedDescription": "Write with 120 Hz PencilKit ink, tables, PDFs, math expressions, and unbounded infinite whiteboards synced live with Merlin Windows over LAN or ZeroTier.",
+      "iconURL": "https://raw.githubusercontent.com/iftytifty/merlin-builds/main/icon.png",
+      "tintColor": "#E0A800",
+      "category": "productivity",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-15",
+          "localizedDescription": "3-button Pencil/Scribble/Finger controls, Dark/Light ink fix, Infinite Whiteboard Fit button, and live bidirectional erasing",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.1-b2/Merlin.ipa",
+          "size": 1732016,
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
