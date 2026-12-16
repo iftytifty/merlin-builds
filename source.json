@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "11",
+          "date": "2026-12-16",
+          "localizedDescription": "Fix partial-erase and multi-stroke erase sync",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.10-b11/Merlin.ipa",
+          "size": 1924274,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.9",
           "buildVersion": "10",
           "date": "2026-12-16",
