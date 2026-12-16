@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "5",
+          "date": "2026-12-16",
+          "localizedDescription": "Unify 1194pt scrolling note width, add dynamic downward Apple Notes buffer & sync Math Notes solutions to Windows",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.4-b5/Merlin.ipa",
+          "size": 1800568,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "4",
           "date": "2026-12-15",
