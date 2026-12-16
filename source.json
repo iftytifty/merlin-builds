@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "12",
+          "date": "2026-12-16",
+          "localizedDescription": "Fix PKStroke transform mask bug and long-erase commit pipeline",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.11-b12/Merlin.ipa",
+          "size": 1928547,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "11",
           "date": "2026-12-16",
