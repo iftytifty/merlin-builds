@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.14",
+          "buildVersion": "15",
+          "date": "2026-12-20",
+          "localizedDescription": "Uniform empty body notes, +80% baseline-aligned ruling, Vision OCR auto-title capped to first 30 strokes",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.14-b15/Merlin.ipa",
+          "size": 2506449,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-20",
