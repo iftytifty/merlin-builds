@@ -19,21 +19,21 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.12",
+          "buildVersion": "13",
+          "date": "2026-12-20",
+          "localizedDescription": "Uniform empty body notes, +80% baseline-aligned ruling, Vision OCR auto-title capped to first 30 strokes",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.12-b13/Merlin.ipa",
+          "size": 2506449,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "14",
           "date": "2026-12-20",
           "localizedDescription": "Fix PencilKit touch routing, active-only Pencil latch, and Markup-off pass-through",
           "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.13-b14/Merlin.ipa",
           "size": 2499598,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.12",
-          "buildVersion": "13",
-          "date": "2026-12-20",
-          "localizedDescription": "Overhaul: enforce allowLan & paired-device recording, Vision OCR auto-title, floating image crop & viewport placement, compact iPhone toolbar",
-          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.12-b13/Merlin.ipa",
-          "size": 2498965,
           "minOSVersion": "18.0"
         },
         {
