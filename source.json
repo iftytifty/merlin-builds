@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "16",
+          "date": "2026-12-21",
+          "localizedDescription": "PC 34e0588 parity: ruling visibility slider (25%-250%), On Lines / Centered alignment toggle, boosted ruling contrast, crisp dots, and exact 58/43/61 PC vertical ruling & baseline alignment",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.15-b16/Merlin.ipa",
+          "size": 2530429,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "15",
           "date": "2026-12-20",
