@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.20",
+          "buildVersion": "21",
+          "date": "2026-12-21",
+          "localizedDescription": "Lock iPad paper ruling origin to 58.0",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.20-b21/Merlin.ipa",
+          "size": 2510818,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.19",
           "buildVersion": "20",
           "date": "2026-12-21",
@@ -142,15 +151,6 @@
           "localizedDescription": "Fix Scrolling Notes 120ms live erase and eliminate sheet-expansion ink flicker",
           "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.6-b7/Merlin.ipa",
           "size": 1852663,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.5",
-          "buildVersion": "6",
-          "date": "2026-12-16",
-          "localizedDescription": "Fix Scrolling Note teleport/loop and bottom first-stroke drop with UIScrollView host & post-stroke runway expansion",
-          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.5-b6/Merlin.ipa",
-          "size": 1827260,
           "minOSVersion": "18.0"
         }
       ]
