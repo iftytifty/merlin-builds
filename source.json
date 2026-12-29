@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.22",
+          "buildVersion": "23",
+          "date": "2026-12-28",
+          "localizedDescription": "Cap iPad doc scale at 1.0x, lock PKCanvasView zoom/offset, minimal sync dot, per-note Version History, luxury Folio covers, unified blur-in polish, and restoreNoteVersion fix",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.22-b23/Merlin.ipa",
+          "size": 2869647,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.21",
           "buildVersion": "22",
           "date": "2026-12-25",
@@ -142,15 +151,6 @@
           "localizedDescription": "Native PKCanvasView Whiteboard inking and deterministic 40ms live erase",
           "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.8-b9/Merlin.ipa",
           "size": 1864992,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.7",
-          "buildVersion": "8",
-          "date": "2026-12-16",
-          "localizedDescription": "Restore native Apple Notes PKCanvasView inking with 8192pt-bucketed non-flicker frame and 120ms live erase",
-          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.7-b8/Merlin.ipa",
-          "size": 1844320,
           "minOSVersion": "18.0"
         }
       ]
