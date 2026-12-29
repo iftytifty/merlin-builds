@@ -19,6 +19,15 @@
       "category": "productivity",
       "versions": [
         {
+          "version": "0.1.23",
+          "buildVersion": "24",
+          "date": "2026-12-28",
+          "localizedDescription": "Lock document PKCanvasView geometry, drop anchorPoint=.zero, lock scroll zoom to 1.0x, and lower canvas bucket to 4096pt",
+          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.23-b24/Merlin.ipa",
+          "size": 2871019,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1.22",
           "buildVersion": "23",
           "date": "2026-12-28",
@@ -142,15 +151,6 @@
           "localizedDescription": "Native .pkd persistence, incremental PC merge, 10ms live erase & thickness tuning",
           "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.9-b10/Merlin.ipa",
           "size": 1912887,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.8",
-          "buildVersion": "9",
-          "date": "2026-12-16",
-          "localizedDescription": "Native PKCanvasView Whiteboard inking and deterministic 40ms live erase",
-          "downloadURL": "https://github.com/iftytifty/merlin-builds/releases/download/v0.1.8-b9/Merlin.ipa",
-          "size": 1864992,
           "minOSVersion": "18.0"
         }
       ]
